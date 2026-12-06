@@ -1,0 +1,23 @@
+Competition — ZedでのC++開発
+
+■ ビルド・実行
+1. ZedでCompetitionを開き、対象の main.cpp を選ぶ。
+2. Ctrl+Shift+P → task: spawn →「C++: 開いているファイルをビルド」
+   ファイルを保存し、同じフォルダに main.exe を生成する。
+3. Ctrl+Shift+P → task: spawn →「C++: ビルド済みファイルを実行」
+   ターミナルで入力する。例: _test/main.cpp は「2 3」を入力すると「5」。
+- ソースを変更したら再ビルドする。タスク設定は .zed/tasks.json。
+
+■ 開発環境
+- OS：Windows 11（64ビット）
+- コードエディタ：Zed
+- 開発ツールの導入・管理：MSYS2（UCRT64環境）
+- C++コンパイラ：MinGW-w64版GCCの g++（バージョン：16.2.0）
+- C++言語サーバー：clangd（Zedの入力補完・エラー表示）
+- シェル：PowerShell 7（Zedのターミナル）
+- ビルド時のC++規格：C++20（-std=c++20）
+
+■ コンパイラの導入・確認
+1. MSYS2 UCRT64で pacman -S mingw-w64-ucrt-x86_64-gcc を実行する。
+2. Windowsのユーザー環境変数 Path に C:\msys64\ucrt64\bin を追加し、Zedを再起動する。
+3. ZedのPowerShellで g++ --version と (Get-Command g++).Source を実行し、バージョンと実行ファイルの場所を確認する。

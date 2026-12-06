@@ -1,0 +1,14 @@
+[
+  {
+    "label": "C++: 開いているファイルをビルド",
+    "command": "g++",
+    "args": ["-std=c++20", "$ZED_FILE", "-o", "./${ZED_STEM}.exe"],
+    "cwd": "$ZED_DIRNAME",
+    "save": "current"
+  },
+  {
+    "label": "C++: ビルド済みファイルを実行",
+    "command": "./${ZED_STEM}.exe",
+    "cwd": "$ZED_DIRNAME"
+  }
+]
