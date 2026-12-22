@@ -33,6 +33,8 @@
 using namespace std;
 
 int main() {
+
+    //C言語での書き方と同期をとらない
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
@@ -54,12 +56,14 @@ int main() {
     for (int i = 0; i < quest_num; ++i) {
         cin >> start >> end;
 
+        //二分探索で高速に検索
         int before = upper_bound(ends.begin(), ends.end(), start)
                      - ends.begin();
 
         int after = starts.end()
                     - lower_bound(starts.begin(), starts.end(), end);
 
+        //endlよりも\nのほうが余分な処理がなく高速
         cout << before + after << '\n';
     }
 }
